@@ -50,10 +50,10 @@ Both programs are designed to practice concepts such as loops, conditionals, inp
 
 
 ## Concepts Used
-- Loops (`while`, `for`)
-- Conditional statements (`if`, `elif`, `else`)
+- Loops 
+- Conditional statements 
 - Lists and dictionaries
-- String methods (`isupper`, `islower`, `isdigit`)
+- String methods 
 - Input validation and type conversion
 - Basic program flow and logic building
 
