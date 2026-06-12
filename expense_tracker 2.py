@@ -17,7 +17,7 @@ while True:
         category = input("Enter the category of your expense: ")
         amount = input("Enter the amount of your expense: ")
         note = input("Enter a note for your expense: ")
-        date = input("Enter the date of your expense (optional, press enter to skip): ")
+        
 
         if amount.isdigit():
             amount = int (amount)
@@ -25,7 +25,7 @@ while True:
                         "category": category,
                         "amount": amount,
                         "note": note,
-                        "date": date
+                        
                }
 
             expenses.append(expense)
